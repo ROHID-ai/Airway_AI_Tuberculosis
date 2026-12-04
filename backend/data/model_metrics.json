@@ -1,0 +1,20 @@
+{
+  "Pneumonia": {
+    "Accuracy": "94.2%",
+    "Sensitivity": "96.5%",
+    "Specificity": "91.8%",
+    "F1_Score": "94.1%"
+  },
+  "Tuberculosis": {
+    "Accuracy": "92.8%",
+    "Sensitivity": "97.1%",
+    "Specificity": "88.5%",
+    "F1_Score": "92.6%"
+  },
+  "Cough_Audio": {
+    "Accuracy": "89.5%",
+    "Sensitivity": "94.0%",
+    "Specificity": "85.0%",
+    "F1_Score": "89.2%"
+  }
+}

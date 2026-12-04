@@ -1,0 +1,33 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependencies and build output
+node_modules
+dist
+dist-ssr
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Files created while the app runs (they can contain patient data)
+backend/storage/uploads/*
+backend/storage/xai/*
+!backend/storage/uploads/.gitkeep
+!backend/storage/xai/.gitkeep
+
+# Editors and operating system
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store

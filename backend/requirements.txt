@@ -1,0 +1,17 @@
+# Web server
+fastapi==0.139.0
+uvicorn==0.40.0
+python-multipart==0.0.32
+python-dotenv==1.2.2
+requests==2.32.5
+
+# Models (scikit-learn must stay at 1.6.1: the cough model was saved with it)
+tensorflow==2.20.0
+keras==3.13.2
+numpy==2.3.5
+opencv-python==4.13.0.92
+librosa==0.11.0
+soundfile==0.13.1
+audioread==3.1.0
+joblib==1.5.3
+scikit-learn==1.6.1
